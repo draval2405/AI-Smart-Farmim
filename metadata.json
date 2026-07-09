@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Farming Assistant (India Focused)",
+  "description": "A comprehensive smart farming assistant for Indian farmers providing disease detection, fertilizer advice, soil analysis, voice assistance, and weather alerts in Hindi, Gujarati, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
